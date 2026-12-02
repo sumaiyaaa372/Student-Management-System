@@ -52,7 +52,7 @@ Before running this module, make sure you have:
 
 - **Open Terminal / Command Prompt and run**: cd ~/Documents (or any preferred directory)
 
-- **Clone the repository**: git clone https://github.com/MdFoysalMahmud372/student_management_project.git
+- **Clone the repository**: git clone https://github.com/MstSumaiyaAkter/student_management_project.git
 
 - **Go inside the project folder**: cd student-management-project                                         
 - **code .**
@@ -98,7 +98,7 @@ Before running this module, make sure you have:
 
 ## GitHub Repository
 
-https://github.com/MdFoysalMahmud372/student_management_project/tree/main
+https://github.com/MstSumaiyaAkter/student_management_project/tree/main
 
 
 
@@ -120,7 +120,8 @@ This project is open for educational purposes and demo assignment submissions.
 
 ## Author
 
-Md. Foysal Mahmud
+Mst Sumaiya Akter
+
 
 
 
