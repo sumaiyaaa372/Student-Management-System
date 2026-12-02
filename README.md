@@ -52,8 +52,6 @@ Before running this module, make sure you have:
 
 - **Open Terminal / Command Prompt and run**: cd ~/Documents (or any preferred directory)
 
-- **Clone the repository**: git clone https://github.com/MstSumaiyaAkter/student_management_project.git
-
 - **Go inside the project folder**: cd student-management-project                                         
 - **code .**
 
@@ -93,13 +91,6 @@ Before running this module, make sure you have:
 - **Many-to-Many Relation**: Linking students and courses was tricky. Solved by properly using Many2many field in models.
 
 - **Module Visibility**: Module didn’t appear in Apps. Fixed by updating apps list and ensuring 'installable': True.
-
-
-
-## GitHub Repository
-
-https://github.com/MstSumaiyaAkter/student_management_project/tree/main
-
 
 
 ## Notes
